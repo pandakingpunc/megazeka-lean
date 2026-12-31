@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+tools/lean_verify/.lake/
+tools/lean_verify/tmp_check/
+models/
+*.gguf
+*.bin
+*.safetensors
+*.olean
+reports/tahmin-*.jsonl
+data/processed/

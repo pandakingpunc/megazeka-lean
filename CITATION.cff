@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Megazeka-Lean"
+message: "Bu modeli, kodu veya veri kümesini kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+type: software
+authors:
+  - family-names: "Karatüm"
+    given-names: "Mustafa"
+    orcid: "https://orcid.org/0009-0006-7053-2872"
+repository-code: "https://github.com/pandakingpunc/megazeka-lean"
+url: "https://huggingface.co/pandakingpunc/megazeka-lean-tr"
+license: MIT
+version: "1.0"
+date-released: "2026-12-31"
+keywords:
+  - turkish
+  - lean4
+  - mathlib4
+  - autoformalization
+  - formal-verification
+  - qwen3.5
+  - lora
+  - gguf
