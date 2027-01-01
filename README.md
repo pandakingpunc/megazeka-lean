@@ -1,34 +1,38 @@
-# Megazeka-Lean (v1.0 — Veri ve Doğrulama Hattı Hazır)
+# Megazeka-Lean (v1.0)
 
-Türkçe matematik ifadelerini, eşitsizliklerini ve teoremlerini doğrudan derlenebilir **Lean 4 (`v4.37.1`) + Mathlib4** koduna dönüştüren (`ifade` / Autoformalization) ve temel/orta düzey önermeleri `sorry` kullanmadan makine doğrulamalı kanıtlayabilen (`ispat`) yerel uzman model projesi.
+Türkçe matematik ifadelerini, eşitsizliklerini ve teoremlerini doğrudan derlenebilir **Lean 4 (`v4.37.1`) + Mathlib4** koduna dönüştüren (`ifade` / Autoformalization) ve temel/orta düzey önermeleri `sorry` kullanmadan makine doğrulamalı kanıtlayabilen (`ispat`) yerel uzman model.
 
-> **Durum (2026-12-31):** v1 veri kümesi (**13.337** eğitim / **600** doğrulama / **600** iç test / **200** izole kör test = **14.737** örnek) gerçek **Lean 4 `v4.37.1` + Mathlib4** çekirdeğiyle %100 derlenerek hazırlandı ve 0 sızıntıyla donduruldu. Colab Pro L4 eğitimi, ölçümü ve masaüstü uygulaması (`megazeka-lean-app`) bir sonraki aşamada başlatılacaktır.
+## Temel Sonuçlar (`eval/kor_test.jsonl`, 200 İzole Kör Örnek)
 
-## Temel Mimari
+Tüm çıktılar gerçek **Lean 4 `v4.37.1` + Mathlib4** çekirdeğiyle derlenmiş ve çekirdek içi **`BEq+` anlamsal eşdeğerlik (`P_pred ↔ P_gold`)** ile ölçülmüştür.
+
+| Metrik (200 izole kör test) | Taban `Qwen3.5-4B` (Sıkı) | Taban `Qwen3.5-4B` (Ayıklanmış*) | **`Megazeka-Lean v1` (`v1-best` LoRA)** | **`v1` GGUF `Q4_K_M` (RTX 4060, `62,9 tok/sn`)** |
+|---|---:|---:|---:|---:|
+| **Genel Lean 4 Derleme** | `%0,0` | `%47,0` (94/200) | **`%87,0` (174/200)** | **`%81,0` (162/200)** |
+| **Genel `BEq+` Anlamsal Denklik** | `%0,0` | `%37,5` (75/200) | **`%74,0` (148/200)** | **`%70,0` (140/200)** |
+| **`ifade` (Autoformalization, 110)** | `%0,0` | `%60,9` (67/110) | **`%96,36` (106/110)** | **`%94,55` (104/110 · `BEq+ %75,45`)** |
+| **`ispat` (0-`sorry` Tam Kanıt, 90)** | `%0,0` | `%30,0` (27/90) | **`%75,56` (68/90)** | **`%64,44` (58/90)** |
+| **Çıplak Türkçe Girdi (45)** | `%0,0` | `%15,6` (7/45) | **`%91,11` (41/45)** | **`%84,44` (38/45)** |
+| **Saf Çıktı Disiplini / Döngü** | `%0,0` / `%0,5` | — | **`%100,0` / `%0,0`** | **`%100,0` / `%0,5`** |
+| **Token F1** | `%52,45` | — | **`%87,85`** | **`%88,12`** |
+
+*\*Ayıklanmış taban: eğitimsiz modelin çıktısından markdown ```` ```lean4 ```` sarması ve `import Mathlib` satırı çıkarılarak yapılan hoşgörülü kıyas. `Megazeka-Lean v1` sonuçları 0 ayıklama (sıkı ham çıktı) skorlarıdır.*
+
+- **İç test (`data/processed/test.jsonl`, 600 görmediği `yapi_hash`):** Gerçek Lean 4 **`%96,83`** (`ifade %99,0`, `ispat %94,67`), Saf Disiplin **`%100,0`**, Token F1 **`%95,36`**, EM **`%91,33`**.
+- **Ayrıntılı raporlar:** [`reports/VERI_HAZIRLIK_V1.md`](reports/VERI_HAZIRLIK_V1.md) · [`reports/EGITIM_VE_OLCUM_V1.md`](reports/EGITIM_VE_OLCUM_V1.md) · [`docs/SPEC.md`](docs/SPEC.md).
+
+## Mimari ve Eğitim Özeti
 
 - **Taban Model:** `Qwen/Qwen3.5-4B` (`unsloth/Qwen3.5-4B`, Apache 2.0, `enable_thinking=False`)
 - **Sabit Lean Çekirdeği:** `leanprover/lean4:v4.37.1` + Mathlib4 `v4.37.1`
-- **İki Modlu Uzman:**
-  - **`ifade` (Autoformalization):** Saf Lean 4 bildirim imzası (`:= by sorry`), `import Mathlib` / markdown fence / sohbet yok.
-  - **`ispat` (Formal İspat):** Eksiksiz, makine doğrulamalı Lean 4 ispatı (0 `sorry`, 0 `admit`, 0 `axiom`).
-  - **Çıplak Girdi (~%21,2):** Sistem istemi olmadan doğal niyet algılama (`ifade` vs `ispat`).
-- **5 Metrikli Değerlendirme (`src/olc.py`):** Gerçek Lean 4 + Mathlib4 derleme geçerliliği, çekirdek içi **`BEq+` anlamsal eşdeğerlik (`P_pred ↔ P_gold`)**, Lean Token F1 / EM, saf çıktı disiplini ve döngü kontrolü.
-
-## Veri ve Doğrulama Özeti
-
-Ayrıntılar için bkz. [`reports/VERI_HAZIRLIK_V1.md`](reports/VERI_HAZIRLIK_V1.md) ve [`docs/SPEC.md`](docs/SPEC.md).
-
-| Küme | Örnek | `ifade` / `ispat` | Çıplak | Gerçek Lean 4 `v4.37.1` | Çapraz Sızıntı |
-|---|---:|---|---:|---:|---:|
-| `data/processed/train.jsonl` | 13.337 | 6.750 / 6.587 | 2.827 (%21,2) | %100 | 0 |
-| `data/processed/val.jsonl` | 600 | 309 / 291 | 111 (%18,5) | %100 | 0 |
-| `data/processed/test.jsonl` | 600 | 300 / 300 | 139 (%23,2) | %100 | 0 |
-| `eval/kor_test.jsonl` | 200 | 110 / 90 | 45 (%22,5) | %100 | İzole |
+- **Veri Kümesi:** **13.337** eğitim / **600** doğrulama / **600** iç test / **200** izole kör test (**14.737** kayıt, tamamı gerçek Lean 4 `v4.37.1` + Mathlib4 derlemeli, 0 çapraz sızıntı)
+- **Eğitim:** Colab Pro NVIDIA L4 (`bf16`), QLoRA `r=32 / alpha=64`, 2 epoch (`1.668` adım, 49 dk 12 sn, tepe VRAM `12.362 MiB`, `eval_loss 0,15731`)
+- **GGUF:** `Q4_K_M` (`2.685,4 MiB`, RTX 4060 `62,9 tok/sn`) + `Q8_0` (`4.397,0 MiB`, maksimum `ispat` doğruluğu için önerilir)
 
 ## Lisans
 
 - **Kodlar:** [MIT License](LICENSE)
-- **Özgün veri kümesi ve eğitilecek ağırlıklar:** **CC BY-NC-SA 4.0** (0 `CC BY-SA` kaynağı)
+- **Özgün veri kümesi ve eğitilen ağırlıklar:** **CC BY-NC-SA 4.0** (0 `CC BY-SA` kaynağı)
 - **Taban model bildirimi:** [Apache License 2.0 (`Qwen/Qwen3.5-4B`)](LICENSE.Qwen3.5)
 
 ## Yazar

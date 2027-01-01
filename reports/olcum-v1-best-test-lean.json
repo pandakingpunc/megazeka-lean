@@ -1,0 +1,432 @@
+{
+  "kume": "data\\processed\\test.jsonl",
+  "tahmin": "reports\\tahmin-v1-q35-4b-best-test.jsonl",
+  "lean_aktif": true,
+  "genel": {
+    "n": 600,
+    "lean_gecerlilik_pct": 96.83,
+    "token_f1_pct": 95.36,
+    "exact_match_pct": 91.33,
+    "saf_disiplin_pct": 100.0,
+    "dongu_pct": 0.0
+  },
+  "mod": {
+    "ifade": {
+      "n": 300,
+      "lean_gecerlilik_pct": 99.0,
+      "token_f1_pct": 95.47,
+      "exact_match_pct": 91.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "ispat": {
+      "n": 300,
+      "lean_gecerlilik_pct": 94.67,
+      "token_f1_pct": 95.25,
+      "exact_match_pct": 91.67,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    }
+  },
+  "ciplak": {
+    "ciplak": {
+      "n": 139,
+      "lean_gecerlilik_pct": 94.24,
+      "token_f1_pct": 94.97,
+      "exact_match_pct": 88.49,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "yonergeli": {
+      "n": 461,
+      "lean_gecerlilik_pct": 97.61,
+      "token_f1_pct": 95.48,
+      "exact_match_pct": 92.19,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    }
+  },
+  "kategori": {
+    "analiz": {
+      "n": 51,
+      "lean_gecerlilik_pct": 100.0,
+      "token_f1_pct": 95.3,
+      "exact_match_pct": 94.12,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "cebir": {
+      "n": 117,
+      "lean_gecerlilik_pct": 99.15,
+      "token_f1_pct": 96.78,
+      "exact_match_pct": 95.73,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "dizi_toplam": {
+      "n": 38,
+      "lean_gecerlilik_pct": 97.37,
+      "token_f1_pct": 94.58,
+      "exact_match_pct": 89.47,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "esitsizlik": {
+      "n": 86,
+      "lean_gecerlilik_pct": 94.19,
+      "token_f1_pct": 94.44,
+      "exact_match_pct": 91.86,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "kombinatorik_liste": {
+      "n": 25,
+      "lean_gecerlilik_pct": 92.0,
+      "token_f1_pct": 92.9,
+      "exact_match_pct": 88.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "kume_fonksiyon": {
+      "n": 41,
+      "lean_gecerlilik_pct": 95.12,
+      "token_f1_pct": 94.6,
+      "exact_match_pct": 82.93,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "lineer_karmasik": {
+      "n": 44,
+      "lean_gecerlilik_pct": 97.73,
+      "token_f1_pct": 96.11,
+      "exact_match_pct": 95.45,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "mantik": {
+      "n": 40,
+      "lean_gecerlilik_pct": 90.0,
+      "token_f1_pct": 92.07,
+      "exact_match_pct": 75.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "onarim": {
+      "n": 50,
+      "lean_gecerlilik_pct": 100.0,
+      "token_f1_pct": 97.4,
+      "exact_match_pct": 100.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "sayi_teorisi": {
+      "n": 83,
+      "lean_gecerlilik_pct": 96.39,
+      "token_f1_pct": 95.28,
+      "exact_match_pct": 89.16,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    },
+    "soyut_cebir": {
+      "n": 25,
+      "lean_gecerlilik_pct": 100.0,
+      "token_f1_pct": 97.11,
+      "exact_match_pct": 92.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0
+    }
+  },
+  "ornek_hatalar": [
+    {
+      "id": "te_00009",
+      "mod": "ispat",
+      "kategori": "dizi_toplam",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.8824,
+      "lean_hatalar": [
+        "L51: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+      ],
+      "girdi": "2^0 + 2^1 + ... + 2^(n-1) + 1 = 2^n ozdesligini lean 4 ile ispatla",
+      "ref": "theorem ikinin_kuvvetleri_toplami (n : ℕ) :\n    (∑ i ∈ Finset.range n, (2 : ℕ) ^ i) + 1 = 2 ^ n := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    rw [Finset.sum_range_",
+      "pred": "theorem tumevarim_toplam_iki (n : ℕ) :\n    ∑ i ∈ Finset.range n, 2 ^ i + 1 = 2 ^ n := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    rw [Finset.sum_range_succ, ih]\n   "
+    },
+    {
+      "id": "te_00082",
+      "mod": "ispat",
+      "kategori": "sayi_teorisi",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.7615,
+      "lean_hatalar": [
+        "L174: unsolved goals",
+        "L177: unsolved goals"
+      ],
+      "girdi": "Bir $n \\in \\mathbb{Z}$ için $3 \\nmid n$ ise $3 \\mid (n^2 - 1)$ olduğunu Lean 4 ile ispatla.",
+      "ref": "theorem uc_bolmezse_kare_eksi_bir (n : ℤ) (h : ¬ 3 ∣ n) : 3 ∣ n ^ 2 - 1 := by\n  have hn : n % 3 ≠ 0 := fun hm => h ⟨n / 3, by omega⟩\n  have hq : ∃ q, n = 3 * q + 1 ∨ n = 3 * q + 2 ",
+      "pred": "theorem uc_bolmez_kare_eksi_bir (n : ℤ) (h : ¬ (3 ∣ n)) : 3 ∣ n ^ 2 - 1 := by\n  have hr : n % 3 = 1 ∨ n % 3 = 2 := by omega\n  set q := n / 3\n  rcases hr with h1 | h2\n  · have hn : "
+    },
+    {
+      "id": "te_00162",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.8073,
+      "lean_hatalar": [
+        "L60: type expected, got",
+        "L60: type expected, got"
+      ],
+      "girdi": "P(x)'ten sabit Q önermesine götüren bir x varsa, her x için P(x) sağlandığında Q'nun da sağlandığını kanıtla.",
+      "ref": "theorem her_kosul_cekim {α : Type*} (P : α → Prop) (Q : Prop) : (∃ x, P x → Q) → ((∀ x, P x) → Q) := by\n  rintro ⟨x, hx⟩ hall\n  exact hx (hall x)",
+      "pred": "theorem sabit_goruntu {α : Type*} (P Q : α → Prop) (h : ∃ x, P x → Q) (hp : ∀ x, P x) : Q := by\n  rcases h with ⟨x, hx⟩\n  exact hx hp x"
+    },
+    {
+      "id": "te_00186",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.4341,
+      "lean_hatalar": [
+        "L185: linarith failed to find a contradiction"
+      ],
+      "girdi": "Reel sayılarda ters üçgen eşitsizliğini ($||a| - |b|| \\le |a - b|$) Lean 4'te ispatla.",
+      "ref": "theorem ters_ucgen_esitsizligi (a b : ℝ) : |(|a| - |b|)| ≤ |a - b| := by\n  rw [abs_le]\n  constructor\n  · have h := abs_add_le (b - a) a\n    have hsub : b - a + a = b := by ring\n   ",
+      "pred": "theorem ters_ucgen_esitsizligi (a b : ℝ) : |a - b| ≥ |a| - |b| := by\n  linarith [abs_sub_le a b]"
+    },
+    {
+      "id": "te_00192",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.4274,
+      "lean_hatalar": [
+        "L216: unsolved goals"
+      ],
+      "girdi": "Birinci derece Schur eşitsizliğinin açılmış biçimi olarak, negatif olmayan üç reel sayı için küpler toplamı artı üç a b c ifadesinin ikili k",
+      "ref": "theorem schur_sonuc_uc_degisken (a b c : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) :\n    a * b * (a + b) + b * c * (b + c) + c * a * (c + a) ≤\n      a ^ 3 + b ^ 3 + c ^ 3 + 3 * a *",
+      "pred": "theorem schur_birinci_derece_reel (a b c : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) :\n    0 ≤ a ^ 3 + b ^ 3 + c ^ 3 + 3 * a * b * c - (a * b + b * c + c * a) := by\n  have heq : a "
+    },
+    {
+      "id": "te_00245",
+      "mod": "ifade",
+      "kategori": "kume_fonksiyon",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.8333,
+      "lean_hatalar": [
+        "L240: Function expected at"
+      ],
+      "girdi": "Kare fonksiyonunun negatif olmayan gerçel sayılar kümesi üzerinde birebir olduğunu Set.InjOn ile ifade et.",
+      "ref": "theorem kare_negatif_olmayanda_birebir : Set.InjOn (fun x : ℝ => x ^ 2) (Set.Ici (0 : ℝ)) := by sorry",
+      "pred": "theorem kare_birebir_negatif_olmaz :\n    Function.Injective (fun x : ℝ => x ^ 2) (Set.Ici 0) := by sorry"
+    },
+    {
+      "id": "te_00246",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.7358,
+      "lean_hatalar": [
+        "L245: unsolved goals"
+      ],
+      "girdi": "|a-b|<=c ise |a|<=|b|+c oldugunu kanitla",
+      "ref": "theorem mutlak_fark_ust_sinir (a b c : ℝ) (h : |a - b| ≤ c) : |a| ≤ |b| + c := by\n  have ht := abs_add_le (a - b) b\n  have hs : a - b + b = a := by ring\n  rw [hs] at ht\n  linarith",
+      "pred": "theorem ucgen_esitsizligi_iki (a b c : ℝ) (h : |a - b| ≤ c) : |a| ≤ |b| + c := by\n  linarith [abs_add_le (by norm_num : 0 ≤ c)]"
+    },
+    {
+      "id": "te_00251",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.4179,
+      "lean_hatalar": [
+        "L32: unexpected token 'end'; expected term",
+        "L11: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+      ],
+      "girdi": "Sıfır ile bir arasındaki bir reel sayı ve herhangi bir doğal sayı üssü için bir eksi n çarpı x değerinin, bir eksi x'in n'inci kuvvetinden k",
+      "ref": "theorem bernoulli_ters_esitsizlik (x : ℝ) (n : ℕ) (hx0 : 0 ≤ x) (hx1 : x ≤ 1) :\n    1 - (n : ℝ) * x ≤ (1 - x) ^ n := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    pus",
+      "pred": "theorem bernoulli_negatif_x (x : ℝ) (hx : 0 < x) (n : ℕ) :\n    (1 - x) ^ n ≤ 1 - n * x := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    rw [pow_succ]\n    have h1 : 1 "
+    },
+    {
+      "id": "te_00272",
+      "mod": "ispat",
+      "kategori": "lineer_karmasik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.7073,
+      "lean_hatalar": [
+        "L151: Unknown constant `Set.mem_bot`",
+        "L152: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce"
+      ],
+      "girdi": "Eğer bir doğrusal dönüşüm birebir ise, görüntüsü sıfır olan her vektör sıfırdır. Lean 4 ile ispatla.",
+      "ref": "theorem birebir_lineer_cekirdek_sifir {V W : Type*} [AddCommGroup V] [Module ℝ V]\n    [AddCommGroup W] [Module ℝ W] (f : V →ₗ[ℝ] W) (hf : Function.Injective f)\n    (x : V) (hx : f ",
+      "pred": "theorem birebir_goruntu_sifir {V W : Type*} [AddCommGroup V] [Module ℝ V]\n    [AddCommGroup W] [Module ℝ W] (f : V →ₗ[ℝ] W) (hf : Function.Injective f) :\n    f ⁻¹' {0} = ⊥ := by\n  "
+    },
+    {
+      "id": "te_00286",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.9167,
+      "lean_hatalar": [
+        "L228: unsolved goals"
+      ],
+      "girdi": "6y + 9 = 51 denklemini saglayan en az bir y reel sayisi vardir lean 4 kanitini yaz",
+      "ref": "theorem varlik_dogrusal_6911 : ∃ y : ℝ, 6 * y + 9 = 51 := by\n  exact ⟨7, by norm_num⟩",
+      "pred": "theorem varlik_dogrusal_6900 : ∃ y : ℝ, 6 * y + 9 = 51 := by\n  exact ⟨8, by norm_num⟩"
+    },
+    {
+      "id": "te_00404",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.9231,
+      "lean_hatalar": [
+        "L20: unsolved goals"
+      ],
+      "girdi": "exists t reel, 6t + 11 = -31 lean4 tam kanit",
+      "ref": "theorem varlik_dogrusal_6529 : ∃ t : ℝ, 6 * t + 11 = -31 := by\n  exact ⟨-7, by norm_num⟩",
+      "pred": "theorem varlik_dogrusal_6900 : ∃ t : ℝ, 6 * t + 11 = -31 := by\n  exact ⟨-8, by norm_num⟩"
+    },
+    {
+      "id": "te_00431",
+      "mod": "ifade",
+      "kategori": "kombinatorik_liste",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.7119,
+      "lean_hatalar": [
+        "L173: failed to synthesize instance of type class",
+        "L173: failed to synthesize instance of type class"
+      ],
+      "girdi": "Bir $l_1$ listesi $l_2$ listesinin permütasyonu ise (`List.Perm`) uzunlukları ve eleman toplamları eşittir.",
+      "ref": "theorem permutasyon_uzunluk_ve_toplam (l1 l2 : List ℕ) (h : l1.Perm l2) :\n    l1.length = l2.length ∧ l1.sum = l2.sum := by sorry",
+      "pred": "theorem liste_permutasyon_uzunluk_ve_toplam {α : Type*} [DecidableEq α] (l1 l2 : List α) :\n    l1.Perm l2 → l1.length = l2.length ∧ l1.sum = l2.sum := by sorry"
+    },
+    {
+      "id": "te_00478",
+      "mod": "ispat",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.993,
+      "lean_hatalar": [
+        "L152: unsolved goals",
+        "L153: unsolved goals"
+      ],
+      "girdi": "bir tam karenin 5e bolumunden kalan 0 1 veya 4 olur lean4 kanitla",
+      "ref": "theorem kare_mod_bes (n : ℕ) : n ^ 2 % 5 = 0 ∨ n ^ 2 % 5 = 1 ∨ n ^ 2 % 5 = 4 := by\n  have hq : ∃ q, n = 5 * q ∨ n = 5 * q + 1 ∨ n = 5 * q + 2 ∨ n = 5 * q + 3 ∨ n = 5 * q + 4 := ⟨n ",
+      "pred": "theorem kare_mod_bes (n : ℤ) : n ^ 2 % 5 = 0 ∨ n ^ 2 % 5 = 1 ∨ n ^ 2 % 5 = 4 := by\n  have hq : ∃ q, n = 5 * q ∨ n = 5 * q + 1 ∨ n = 5 * q + 2 ∨ n = 5 * q + 3 ∨ n = 5 * q + 4 := ⟨n "
+    },
+    {
+      "id": "te_00479",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.8067,
+      "lean_hatalar": [
+        "L159: unsolved goals"
+      ],
+      "girdi": "Kısmi kesirlere ayırma özdeşliği olarak x ≠ 0 ve x ≠ -1 iken 1/(x(x + 1)) = 1/x - 1/(x + 1) eşitliğini gerçel sayılarda kanıtla.",
+      "ref": "theorem kismi_kesir_x_x_arti_1 (x : ℝ) (h0 : x ≠ 0) (h1 : x ≠ -1) :\n    1 / (x * (x + 1)) = 1 / x - 1 / (x + 1) := by\n  have hp : x + 1 ≠ 0 := by intro hc; apply h1; linarith\n  fie",
+      "pred": "theorem kismi_kesir_bir_arti_bir (x : ℝ) (hx : x ≠ 0) (hxk : x ≠ -1) :\n    1 / (x * (x + 1)) = 1 / x - 1 / (x + 1) := by\n  field_simp\n  try ring"
+    },
+    {
+      "id": "te_00500",
+      "mod": "ispat",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.9231,
+      "lean_hatalar": [
+        "L268: Type mismatch"
+      ],
+      "girdi": "bir dogal sayiya mod degerini m yi ekliyince kalan deyismez lean4 te kanitla",
+      "ref": "theorem mod_ekle_degismez (a m : ℕ) : (a + m) % m = a % m := by\n  exact Nat.add_mod_right a m",
+      "pred": "theorem mod_arti_kalan (a m : ℕ) : (a + m) % m = a % m := by\n  exact Nat.add_mod a m"
+    },
+    {
+      "id": "te_00511",
+      "mod": "ispat",
+      "kategori": "kume_fonksiyon",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.8966,
+      "lean_hatalar": [
+        "L58: linarith failed to find a contradiction"
+      ],
+      "girdi": "Sıfırdan farklı bir a katsayısı için f(x) = ax + b reel fonksiyonunun birebirliğini kanıtla.",
+      "ref": "theorem afin_birebir_reel (a b : ℝ) (ha : a ≠ 0) : Function.Injective (fun x : ℝ => a * x + b) := by\n  intro x y h\n  dsimp at h\n  exact mul_left_cancel₀ ha (by linarith)",
+      "pred": "theorem dogrusal_birebir_reel (a b : ℝ) (ha : a ≠ 0) :\n    Function.Injective (fun x : ℝ => a * x + b) := by\n  intro x y h\n  dsimp at h\n  linarith"
+    },
+    {
+      "id": "te_00537",
+      "mod": "ifade",
+      "kategori": "kombinatorik_liste",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.7097,
+      "lean_hatalar": [
+        "L193: type expected, got"
+      ],
+      "girdi": "Ayrık birleştirme (sigma) kardinalitesi: $\\left|\\bigcup_{i \\in I} s_i\\right| \\le \\sum_{i \\in I} |s_i|$ önermesini formal olarak yaz.",
+      "ref": "theorem sonlu_birlestirme_card_ust_sinir {ι α : Type*} [DecidableEq α]\n    (I : Finset ι) (s : ι → Finset α) :\n    (I.biUnion s).card ≤ ∑ i ∈ I, (s i).card := by sorry",
+      "pred": "theorem ayrik_birlesme_kardinalite {α ι : Type*} (s : ι → Set α) (hdisj : Disjoint s) :\n    Cardinal (⋃ i, s i) ≤ ∑ i, Cardinal (s i) := by sorry"
+    },
+    {
+      "id": "te_00570",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.8295,
+      "lean_hatalar": [
+        "L100: failed to prove positivity/nonnegativity/nonzeroness"
+      ],
+      "girdi": "Herhangi iki reel sayı için dördüncü kuvvetlerinin toplamının, birincinin küpü çarpı ikinci ile birinci çarpı ikincinin küpünün toplamından ",
+      "ref": "theorem am_gm_dorduncu_iki (a b : ℝ) :\n    a ^ 3 * b + a * b ^ 3 ≤ a ^ 4 + b ^ 4 := by\n  have heq : a ^ 4 + b ^ 4 - (a ^ 3 * b + a * b ^ 3) =\n      (a - b) ^ 2 * (a ^ 2 + a * b + b",
+      "pred": "theorem toplam_dorduncu_kuvvet_iki (a b : ℝ) :\n    a ^ 3 * b + a * b ^ 3 ≤ a ^ 4 + b ^ 4 := by\n  have heq : a ^ 4 + b ^ 4 - (a ^ 3 * b + a * b ^ 3) = (a - b) ^ 2 * (a ^ 2 + a * b +"
+    },
+    {
+      "id": "te_00600",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": null,
+      "f1": 0.9167,
+      "lean_hatalar": [
+        "L255: unsolved goals"
+      ],
+      "girdi": "$\\exists y \\in \\mathbb{R},\\; 6y + 6 = 48$. Eksiksiz Lean 4 kanıtını yaz.",
+      "ref": "theorem varlik_dogrusal_6569 : ∃ y : ℝ, 6 * y + 6 = 48 := by\n  exact ⟨7, by norm_num⟩",
+      "pred": "theorem varlik_dogrusal_6901 : ∃ y : ℝ, 6 * y + 6 = 48 := by\n  exact ⟨8, by norm_num⟩"
+    }
+  ]
+}

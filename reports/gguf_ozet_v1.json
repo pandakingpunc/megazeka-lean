@@ -1,0 +1,16 @@
+[
+  {
+    "quant": "q4_k_m",
+    "dosya": "megazeka-lean-v1-q4_k_m.gguf",
+    "kaynak": "/content/gguf_out/q4_k_m_gguf/Qwen3.5-4B.Q4_K_M.gguf",
+    "boyut_mib": 2685.4,
+    "sha256": "966f11dd6cc8957f1a3639619075e9dc8d1686347911e216dce26f4033f0147f"
+  },
+  {
+    "quant": "q8_0",
+    "dosya": "megazeka-lean-v1-q8_0.gguf",
+    "kaynak": "/content/gguf_out/q8_0_gguf/Qwen3.5-4B.Q8_0.gguf",
+    "boyut_mib": 4397.0,
+    "sha256": "e1c3faaf7f919ae3e3914391c8f44cf0627a58f57b694220a7cd26791a7995ad"
+  }
+]

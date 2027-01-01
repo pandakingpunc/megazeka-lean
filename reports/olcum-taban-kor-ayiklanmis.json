@@ -1,0 +1,37 @@
+{
+  "GENEL": {
+    "n": 200,
+    "lean_ok": 94,
+    "lean_pct": 47.0,
+    "beq_ok": 75,
+    "beq_pct": 37.5
+  },
+  "IFADE": {
+    "n": 110,
+    "lean_ok": 67,
+    "lean_pct": 60.91,
+    "beq_ok": 49,
+    "beq_pct": 44.55
+  },
+  "ISPAT": {
+    "n": 90,
+    "lean_ok": 27,
+    "lean_pct": 30.0,
+    "beq_ok": 26,
+    "beq_pct": 28.89
+  },
+  "CIPLAK": {
+    "n": 45,
+    "lean_ok": 7,
+    "lean_pct": 15.56,
+    "beq_ok": 7,
+    "beq_pct": 15.56
+  },
+  "YONERGELI": {
+    "n": 155,
+    "lean_ok": 87,
+    "lean_pct": 56.13,
+    "beq_ok": 68,
+    "beq_pct": 43.87
+  }
+}

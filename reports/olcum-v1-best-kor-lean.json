@@ -1,0 +1,598 @@
+{
+  "kume": "eval\\kor_test.jsonl",
+  "tahmin": "reports\\tahmin-v1-q35-4b-best-kor.jsonl",
+  "lean_aktif": true,
+  "genel": {
+    "n": 200,
+    "lean_gecerlilik_pct": 87.0,
+    "token_f1_pct": 87.85,
+    "exact_match_pct": 32.0,
+    "saf_disiplin_pct": 100.0,
+    "dongu_pct": 0.0,
+    "beq_esdeger_pct": 74.0,
+    "beq_n": 200
+  },
+  "mod": {
+    "ifade": {
+      "n": 110,
+      "lean_gecerlilik_pct": 96.36,
+      "token_f1_pct": 92.06,
+      "exact_match_pct": 40.91,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 75.45,
+      "beq_n": 110
+    },
+    "ispat": {
+      "n": 90,
+      "lean_gecerlilik_pct": 75.56,
+      "token_f1_pct": 82.71,
+      "exact_match_pct": 21.11,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 72.22,
+      "beq_n": 90
+    }
+  },
+  "ciplak": {
+    "ciplak": {
+      "n": 45,
+      "lean_gecerlilik_pct": 91.11,
+      "token_f1_pct": 87.36,
+      "exact_match_pct": 33.33,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 75.56,
+      "beq_n": 45
+    },
+    "yonergeli": {
+      "n": 155,
+      "lean_gecerlilik_pct": 85.81,
+      "token_f1_pct": 88.0,
+      "exact_match_pct": 31.61,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 73.55,
+      "beq_n": 155
+    }
+  },
+  "kategori": {
+    "analiz": {
+      "n": 20,
+      "lean_gecerlilik_pct": 95.0,
+      "token_f1_pct": 86.46,
+      "exact_match_pct": 30.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 75.0,
+      "beq_n": 20
+    },
+    "cebir": {
+      "n": 26,
+      "lean_gecerlilik_pct": 84.62,
+      "token_f1_pct": 86.7,
+      "exact_match_pct": 38.46,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 65.38,
+      "beq_n": 26
+    },
+    "dizi_toplam": {
+      "n": 16,
+      "lean_gecerlilik_pct": 93.75,
+      "token_f1_pct": 90.83,
+      "exact_match_pct": 31.25,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 75.0,
+      "beq_n": 16
+    },
+    "esitsizlik": {
+      "n": 24,
+      "lean_gecerlilik_pct": 91.67,
+      "token_f1_pct": 91.94,
+      "exact_match_pct": 54.17,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 79.17,
+      "beq_n": 24
+    },
+    "kombinatorik_liste": {
+      "n": 12,
+      "lean_gecerlilik_pct": 75.0,
+      "token_f1_pct": 85.22,
+      "exact_match_pct": 41.67,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 75.0,
+      "beq_n": 12
+    },
+    "kume_fonksiyon": {
+      "n": 18,
+      "lean_gecerlilik_pct": 83.33,
+      "token_f1_pct": 87.73,
+      "exact_match_pct": 16.67,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 77.78,
+      "beq_n": 18
+    },
+    "lineer_karmasik": {
+      "n": 16,
+      "lean_gecerlilik_pct": 93.75,
+      "token_f1_pct": 83.56,
+      "exact_match_pct": 6.25,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 87.5,
+      "beq_n": 16
+    },
+    "mantik": {
+      "n": 16,
+      "lean_gecerlilik_pct": 81.25,
+      "token_f1_pct": 84.76,
+      "exact_match_pct": 12.5,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 75.0,
+      "beq_n": 16
+    },
+    "onarim": {
+      "n": 16,
+      "lean_gecerlilik_pct": 93.75,
+      "token_f1_pct": 98.89,
+      "exact_match_pct": 75.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 93.75,
+      "beq_n": 16
+    },
+    "sayi_teorisi": {
+      "n": 24,
+      "lean_gecerlilik_pct": 83.33,
+      "token_f1_pct": 84.08,
+      "exact_match_pct": 16.67,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 58.33,
+      "beq_n": 24
+    },
+    "soyut_cebir": {
+      "n": 12,
+      "lean_gecerlilik_pct": 75.0,
+      "token_f1_pct": 86.06,
+      "exact_match_pct": 25.0,
+      "saf_disiplin_pct": 100.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 58.33,
+      "beq_n": 12
+    }
+  },
+  "ornek_hatalar": [
+    {
+      "id": "kor_001",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.9,
+      "lean_hatalar": [
+        "L5: unsolved goals"
+      ],
+      "girdi": "Her a ve b gerçel sayısı için a artı b nin küpü ile a eksi b nin küpünün farkının, iki b çarpı üç a kare artı b kareye eşit olduğunu Lean 4 ",
+      "ref": "theorem kup_farki_ozdesligi (a b : ℝ) :\n    (a + b) ^ 3 - (a - b) ^ 3 = 2 * b * (3 * a ^ 2 + b ^ 2) := by\n  ring",
+      "pred": "theorem kup_fark_birlesik (a b : ℝ) :\n    a ^ 3 - b ^ 3 = (a + b) * (3 * a ^ 2 + b ^ 2) := by\n  ring"
+    },
+    {
+      "id": "kor_004",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.944,
+      "lean_hatalar": [],
+      "girdi": "Üç gerçel sayının toplamı sıfır ise küplerinin toplamının bu üç sayının çarpımının üç katına eşit olduğunu kanıtla.",
+      "ref": "theorem toplami_sifir_kupler (a b c : ℝ) (h : a + b + c = 0) :\n    a ^ 3 + b ^ 3 + c ^ 3 = 3 * a * b * c := by\n  have hc : c = -(a + b) := by linarith\n  rw [hc]\n  ring",
+      "pred": "theorem toplam_kupler_carpim_uc (a b c : ℝ) (h : a + b + c = 0) :\n    a ^ 3 + b ^ 3 + c ^ 3 = 3 * (a * b * c) := by\n  have hc : c = -(a + b) := by linear_combination h\n  rw [hc]\n  "
+    },
+    {
+      "id": "kor_005",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8409,
+      "lean_hatalar": [],
+      "girdi": "x ikiden farkli bi reel sayiysa (x^2 - 4)/(x - 2) nin x+2 ye esit oldugunu lean4 de ispatlarmisin",
+      "ref": "theorem rasyonel_iki_kare_sadelestirme (x : ℝ) (hx : x ≠ 2) :\n    (x ^ 2 - 4) / (x - 2) = x + 2 := by\n  have hne : x - 2 ≠ 0 := sub_ne_zero.mpr hx\n  field_simp <;> ring",
+      "pred": "theorem rasyonel_ozdeslik_2707 (x : ℝ) (hx : x - 2 ≠ 0) : (x ^ 2 - 4) / (x - 2) = x + 2 := by\n  field_simp\n  ring"
+    },
+    {
+      "id": "kor_007",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7097,
+      "lean_hatalar": [
+        "L43: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+      ],
+      "girdi": "x!=0 reel sayi ve x + 1/x = 3 ise x^2 + 1/x^2 = 7 oldugunu ispatla",
+      "ref": "theorem ters_toplamdan_kare_toplam (x : ℝ) (hx : x ≠ 0) (h : x + 1 / x = 3) :\n    x ^ 2 + 1 / x ^ 2 = 7 := by\n  have hsq : x ^ 2 + 1 / x ^ 2 = (x + 1 / x) ^ 2 - 2 := by\n    field_s",
+      "pred": "theorem rasyonel_kare_toplam_iki (x : ℝ) (hx : x ≠ 0) (h : x + 1 / x = 3) :\n    x ^ 2 + 1 / x ^ 2 = 7 := by\n  rw [← h]\n  field_simp\n  try ring"
+    },
+    {
+      "id": "kor_010",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.5829,
+      "lean_hatalar": [
+        "L63: linarith failed to find a contradiction"
+      ],
+      "girdi": "uc reel sayinin kareleri toplami sifirsa ucununde sifir oldugunu lean 4 kanitiyla yaz",
+      "ref": "theorem uc_kare_toplami_sifir (a b c : ℝ) (h : a ^ 2 + b ^ 2 + c ^ 2 = 0) :\n    a = 0 ∧ b = 0 ∧ c = 0 := by\n  have ha : a ^ 2 = 0 := by nlinarith [sq_nonneg a, sq_nonneg b, sq_nonn",
+      "pred": "theorem uc_kare_toplami_sifir (a b c : ℝ) (h : a ^ 2 + b ^ 2 + c ^ 2 = 0) : a = 0 ∧ b = 0 ∧ c = 0 := by\n  constructor <;> nlinarith [sq_nonneg a, sq_nonneg b, sq_nonneg c]"
+    },
+    {
+      "id": "kor_011",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.4615,
+      "lean_hatalar": [
+        "L70: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+        "L72: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+      ],
+      "girdi": "Her x gerçel sayısı için x kare artı p x artı q polinomu x eksi r ile x eksi s çarpımına eşitse, p nin r artı s toplamının eksilisine ve q n",
+      "ref": "theorem vieta_ikinci_derece (p q r s : ℝ)\n    (h : ∀ x : ℝ, x ^ 2 + p * x + q = (x - r) * (x - s)) :\n    p = -(r + s) ∧ q = r * s := by\n  have h0 : q = r * s := by\n    have := h 0\n",
+      "pred": "theorem vieta_acilim_kare_polinom (x p q r s : ℝ) (h : x ^ 2 + p * x + q = (x - r) * (x - s)) :\n    p = -(r + s) ∧ q = r * s := by\n  constructor\n  · rw [← h]\n    ring\n  · rw [← h]\n"
+    },
+    {
+      "id": "kor_021",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8913,
+      "lean_hatalar": [],
+      "girdi": "pozitif a ve b reel sayilari icin ln(a^2 * b^3) = 2*ln(a) + 3*ln(b) formal lean 4 yazimi",
+      "ref": "theorem logaritma_kuvvet_carpim (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :\n    Real.log (a ^ 2 * b ^ 3) = 2 * Real.log a + 3 * Real.log b := by sorry",
+      "pred": "theorem log_carpim_8919 (a b : ℝ) (hx : a ≠ 0) (hy : b ≠ 0) : Real.log (a ^ 2 * b ^ 3) = 2 * Real.log a + 3 * Real.log b := by\n  sorry"
+    },
+    {
+      "id": "kor_022",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.9067,
+      "lean_hatalar": [],
+      "girdi": "$e^{2x} - 5e^x + 6 = 0$ denklemini sağlayan her $x \\in \\mathbb{R}$ için $x = \\ln 2$ veya $x = \\ln 3$ önermesini Lean 4 olarak kodla.",
+      "ref": "theorem ustel_denklem_kokleri (x : ℝ) (h : Real.exp (2 * x) - 5 * Real.exp x + 6 = 0) :\n    x = Real.log 2 ∨ x = Real.log 3 := by sorry",
+      "pred": "theorem ustel_2x_5x_6_kok (x : ℝ) :\n    Real.exp (2 * x) - 5 * Real.exp x + 6 = 0 ↔ x = Real.log 2 ∨ x = Real.log 3 := by sorry"
+    },
+    {
+      "id": "kor_023",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8947,
+      "lean_hatalar": [],
+      "girdi": "Sıfırdan farklı iki gerçel katsayılı polinomun çarpımının derecesi, polinomların derecelerinin toplamına eşittir. Bunu Lean 4 ifadesi olarak",
+      "ref": "theorem polinom_carpim_derecesi (p q : Polynomial ℝ) (hp : p ≠ 0) (hq : q ≠ 0) :\n    (p * q).natDegree = p.natDegree + q.natDegree := by sorry",
+      "pred": "theorem polinom_carpim_derece (p q : Polynomial ℝ) (hp : p ≠ 0) (hq : q ≠ 0) :\n    (p * q).degree = p.degree + q.degree := by sorry"
+    },
+    {
+      "id": "kor_031",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8839,
+      "lean_hatalar": [
+        "L37: linarith failed to find a contradiction",
+        "L39: unsolved goals"
+      ],
+      "girdi": "Negatif olmayan a ve b gerçel sayıları için a artı b ile a kare artı b karenin çarpımının, a küp artı b küpün iki katından küçük veya eşit o",
+      "ref": "theorem kup_ve_kare_carpim_esitsizligi (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :\n    (a + b) * (a ^ 2 + b ^ 2) ≤ 2 * (a ^ 3 + b ^ 3) := by\n  have h1 : 2 * (a ^ 3 + b ^ 3) - (a + b) * (",
+      "pred": "theorem iki_kup_arti_carpim (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :\n    a + b ≤ a ^ 2 + b ^ 2 ∧ 2 * (a ^ 3 + b ^ 3) ≤ a ^ 2 + b ^ 2 := by\n  constructor\n  · nlinarith [sq_nonneg (a - "
+    },
+    {
+      "id": "kor_036",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.9474,
+      "lean_hatalar": [
+        "L80: Function expected at",
+        "L80: Function expected at"
+      ],
+      "girdi": "|x - 3| <= 2 esitsizligini saglayan x reel sayisi icin 1 <= x ve x <= 5 oldugunu ispatla",
+      "ref": "theorem mutlak_deger_aralik_cikarimi (x : ℝ) (h : |x - 3| ≤ 2) :\n    1 ≤ x ∧ x ≤ 5 := by\n  rw [abs_le] at h\n  constructor <;> linarith",
+      "pred": "theorem mutlak_deger_ust_sinir_iki (x : ℝ) (h : |x - 3| ≤ 2) : 1 ≤ x ∧ x ≤ 5 := by\n  constructor <;> linarith [abs_le h]"
+    },
+    {
+      "id": "kor_040",
+      "mod": "ifade",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8909,
+      "lean_hatalar": [],
+      "girdi": "Pozitif a, b, c gerçel sayıları için a bölü b artı c, b bölü c artı a ve c bölü a artı b kesirlerinin toplamı en az üç bölü ikidir. Bu Nesbi",
+      "ref": "theorem nesbitt_esitsizligi (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :\n    3 / 2 ≤ a / (b + c) + b / (c + a) + c / (a + b) := by sorry",
+      "pred": "theorem nesbitt_esitsizligi (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :\n    3 / 2 ≤ a / b + b / c + c / a := by sorry"
+    },
+    {
+      "id": "kor_044",
+      "mod": "ifade",
+      "kategori": "esitsizlik",
+      "ciplak": true,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8519,
+      "lean_hatalar": [],
+      "girdi": "Her a ve b gerçel sayısı için a nın mutlak değeri ile b nin mutlak değerinin farkının mutlak değeri, a eksi b nin mutlak değerinden küçük ve",
+      "ref": "theorem ters_ucgen_esitsizligi (a b : ℝ) :\n    |(|a| - |b|)| ≤ |a - b| := by sorry",
+      "pred": "theorem mutlak_fark_ucgen_alt (a b : ℝ) : |a - b| ≤ |a| + |b| := by sorry"
+    },
+    {
+      "id": "kor_048",
+      "mod": "ifade",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.9647,
+      "lean_hatalar": [],
+      "girdi": "Üç gerçel sayının aritmetik ortalamasının karesi, karelerinin aritmetik ortalamasından küçük veya eşittir. Bunu Lean 4 ifadesi olarak kodla.",
+      "ref": "theorem karesel_aritmetik_ortalama_uc (a b c : ℝ) :\n    ((a + b + c) / 3) ^ 2 ≤ (a ^ 2 + b ^ 2 + c ^ 2) / 3 := by sorry",
+      "pred": "theorem qm_am_uc (a b c : ℝ) : (a + b + c) / 3 ^ 2 ≤ Real.sqrt ((a ^ 2 + b ^ 2 + c ^ 2) / 3) := by sorry"
+    },
+    {
+      "id": "kor_052",
+      "mod": "ispat",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7966,
+      "lean_hatalar": [
+        "L14: unsolved goals"
+      ],
+      "girdi": "a ve b tek tam sayilarsa carpimlari da tektir bunu lean4 ile kanitla",
+      "ref": "theorem iki_tek_carpimi_tek (a b : ℤ) (ha : Odd a) (hb : Odd b) :\n    Odd (a * b) := by\n  rcases ha with ⟨m, rfl⟩\n  rcases hb with ⟨n, rfl⟩\n  exact ⟨2 * m * n + m + n, by ring⟩",
+      "pred": "theorem cift_tek_5073 (a b : ℤ) (hn : Odd a) (hm : Odd b) : Odd (a * b) := by\n  rcases hn with ⟨a, rfl⟩\n  rcases hm with ⟨b, rfl⟩\n  exact ⟨a * b + a + b, by ring⟩"
+    },
+    {
+      "id": "kor_055",
+      "mod": "ispat",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.6812,
+      "lean_hatalar": [
+        "L35: Unknown identifier `mul_succ`"
+      ],
+      "girdi": "Her doğal sayı n için n ile n artı birin çarpımının ikiye tam bölündüğünü tümevarımla ispatla.",
+      "ref": "theorem ardisik_iki_dogal_cift (n : ℕ) : 2 ∣ n * (n + 1) := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    rcases ih with ⟨m, hm⟩\n    refine ⟨m + k + 1, ?_⟩\n    calc (",
+      "pred": "theorem iki_boler_ardisik (n : ℕ) : 2 ∣ n * (n + 1) := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    rw [mul_succ]\n    have hq : ∃ q, k = 2 * q ∨ k = 2 * q + 1 := ⟨k "
+    },
+    {
+      "id": "kor_056",
+      "mod": "ispat",
+      "kategori": "sayi_teorisi",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.583,
+      "lean_hatalar": [
+        "L46: unsolved goals",
+        "L47: unsolved goals"
+      ],
+      "girdi": "Her $n \\in \\mathbb{N}$ için $3 \\mid n^3 + 2n$ önermesini Lean 4'te ispatla.",
+      "ref": "theorem kup_arti_iki_n_uce_bolunur (n : ℕ) : 3 ∣ n ^ 3 + 2 * n := by\n  induction n with\n  | zero => simp\n  | succ k ih =>\n    rcases ih with ⟨m, hm⟩\n    refine ⟨m + k ^ 2 + k + 1, ",
+      "pred": "theorem uc_boler_kup_arti_iki (n : ℕ) : 3 ∣ n ^ 3 + 2 * n := by\n  have hq : ∃ q, n = 3 * q ∨ n = 3 * q + 1 ∨ n = 3 * q + 2 := ⟨n / 3, by omega⟩\n  rcases hq with ⟨q, rfl | rfl | rfl"
+    },
+    {
+      "id": "kor_061",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": true,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8462,
+      "lean_hatalar": [],
+      "girdi": "$p$ asal ve $p \\nmid a$ olan doğal sayılar için $a^{p-1} \\equiv 1 \\pmod{p}$.",
+      "ref": "theorem fermat_kucuk_teoremi (p a : ℕ) (hp : Nat.Prime p) (hpa : ¬ p ∣ a) :\n    a ^ (p - 1) ≡ 1 [MOD p] := by sorry",
+      "pred": "theorem fermat_kucuk_4730 (p a : ℕ) (hp : Nat.Prime p) (h : ¬(p ∣ a)) : a ^ (p - 1) % p = 1 := by\n  sorry"
+    },
+    {
+      "id": "kor_065",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8727,
+      "lean_hatalar": [],
+      "girdi": "p asal sayisiysa p nin (p-1)! + 1 i boldugunu soyleyen wilson teoremini lean4e cevir",
+      "ref": "theorem wilson_teoremi (p : ℕ) (hp : Nat.Prime p) :\n    p ∣ Nat.factorial (p - 1) + 1 := by sorry",
+      "pred": "theorem wilson_iki_yonlu (p : ℕ) (hp : Nat.Prime p) : Nat.Prime (Nat.factorial (p - 1) + 1) := by sorry"
+    },
+    {
+      "id": "kor_066",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.925,
+      "lean_hatalar": [],
+      "girdi": "Aralarında asal iki doğal sayı a ve b nin her ikisi de c sayısını bölüyorsa, a çarpı b çarpımı da c yi böler. Bunu Lean 4 teorem imzası olar",
+      "ref": "theorem aralarinda_asal_carpim_boler (a b c : ℕ) (hcop : Nat.Coprime a b)\n    (ha : a ∣ c) (hb : b ∣ c) : a * b ∣ c := by sorry",
+      "pred": "theorem aralarinda_asal_boler_carpim (a b c : ℕ) (h : Nat.Coprime a b) (ha : a ∣ c) (hb : b ∣ c) : a * b ∣ c ^ 2 := by sorry"
+    },
+    {
+      "id": "kor_069",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.9024,
+      "lean_hatalar": [],
+      "girdi": "İkiden büyük her çift doğal sayı iki asal sayının toplamı olarak yazılabilir. Goldbach sanısını Lean 4 önermesi olarak yaz.",
+      "ref": "theorem goldbach_sanisi (n : ℕ) (h2 : 2 < n) (heven : Even n) :\n    ∃ p q : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ p + q = n := by sorry",
+      "pred": "theorem goldbach_sanisi (n : ℕ) (hn : 4 ≤ n) (he : Even n) : ∃ p q : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ p + q = n := by sorry"
+    },
+    {
+      "id": "kor_070",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8571,
+      "lean_hatalar": [],
+      "girdi": "her n tam sayisi icin ardisik uc tam sayinin carpimi n*(n+1)*(n+2) altiya tam bolunur lean4 ifadesi",
+      "ref": "theorem ardisik_uc_tam_altiya_bolunur (n : ℤ) :\n    6 ∣ n * (n + 1) * (n + 2) := by sorry",
+      "pred": "theorem ardisik_uc_tam_sayi_boler (n : ℤ) : (n : ℤ) ∣ n * (n + 1) * (n + 2) := by sorry"
+    },
+    {
+      "id": "kor_073",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.4848,
+      "lean_hatalar": [
+        "L127: failed to synthesize instance of type class"
+      ],
+      "girdi": "Üçün karekökü irrasyonel bir sayıdır.",
+      "ref": "theorem kok_uc_irrasyonel : Irrational (Real.sqrt 3) := by sorry",
+      "pred": "theorem ucun_kare_kok_irrasyonel :\n    Irrational (4 : ℝ) ^ ((1 : ℝ) / 2) := by sorry"
+    },
+    {
+      "id": "kor_074",
+      "mod": "ifade",
+      "kategori": "sayi_teorisi",
+      "ciplak": false,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8621,
+      "lean_hatalar": [],
+      "girdi": "sonsuz sayida ikiz asal oldugunu yani her N den buyuk p ve p+2 nin ikisinin de asal oldugunu formal olarak yaz",
+      "ref": "theorem ikiz_asallar_sanisi (N : ℕ) :\n    ∃ p : ℕ, N < p ∧ Nat.Prime p ∧ Nat.Prime (p + 2) := by sorry",
+      "pred": "theorem ikiz_asal_sonsuz (N : ℕ) : ∀ p : ℕ, N < p → Nat.Prime p → Nat.Prime (p + 2) := by sorry"
+    },
+    {
+      "id": "kor_081",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.5503,
+      "lean_hatalar": [
+        "L32: `push Not` made no progress on the goal"
+      ],
+      "girdi": "(var x, P x veya Q x) <-> (var x, P x) veya (var x, Q x) denkligini ispatıyla yaz",
+      "ref": "theorem varolus_veya_dagilimi {α : Type*} (P Q : α → Prop) :\n    (∃ x, P x ∨ Q x) ↔ (∃ x, P x) ∨ (∃ x, Q x) := by\n  constructor\n  · rintro ⟨x, h | h⟩\n    · exact Or.inl ⟨x, h⟩\n    ",
+      "pred": "theorem niceleyici_forall_or_imp_6502 {α : Type*} (P Q : α → Prop) : (∀ x, P x ∨ Q x) ↔ (∀ x, P x) ∨ (∀ x, Q x) := by\n  push_neg\n  tauto"
+    },
+    {
+      "id": "kor_082",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.6471,
+      "lean_hatalar": [
+        "L38: `push Not` made no progress on the goal"
+      ],
+      "girdi": "Her x için P x ve Q x in sağlanması, her x için P x ve her x için Q x in sağlanmasına denktir; bunu kanıtla.",
+      "ref": "theorem tumel_ve_dagilimi {α : Type*} (P Q : α → Prop) :\n    (∀ x, P x ∧ Q x) ↔ (∀ x, P x) ∧ (∀ x, Q x) := by\n  constructor\n  · intro h\n    exact ⟨fun x => (h x).1, fun x => (h x).",
+      "pred": "theorem niceleyici_forall_and_6502 {α : Type*} (P Q : α → Prop) : (∀ x, P x ∧ Q x) ↔ (∀ x, P x) ∧ (∀ x, Q x) := by\n  push_neg\n  tauto"
+    },
+    {
+      "id": "kor_084",
+      "mod": "ispat",
+      "kategori": "mantik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7647,
+      "lean_hatalar": [
+        "L50: Tactic `rcases` failed: `h : (∀ (x : α), P x → Q x) → (∃ x, P x) → ∃ x, Q x` is not an inductive datatype"
+      ],
+      "girdi": "her x icin P(x) ise Q(x) dogruysa ve P(x) i saglayan bi x varsa Q(x) i saglayan bi x de vardir bunu ispatla",
+      "ref": "theorem varolus_cikarsama {α : Type*} (P Q : α → Prop)\n    (h : ∀ x, P x → Q x) (hex : ∃ x, P x) : ∃ x, Q x := by\n  rcases hex with ⟨x, hx⟩\n  exact ⟨x, h x hx⟩",
+      "pred": "theorem niceleyici_exists_imp_6501 {α : Type*} (P Q : α → Prop) (h : (∀ x, P x → Q x) → (∃ x, P x) → ∃ x, Q x) (hp : ∃ x, P x) : ∃ x, Q x := by\n  rcases h with h | h\n  · exact h hp"
+    },
+    {
+      "id": "kor_085",
+      "mod": "ifade",
+      "kategori": "mantik",
+      "ciplak": true,
+      "gecerli": true,
+      "beq": false,
+      "f1": 0.8358,
+      "lean_hatalar": [],
+      "girdi": "Boş olmayan bir küme üzerinde tanımlı her P yüklemi için, eğer P x doğruysa her y için P y nin doğru olacağı bir x elemanı vardır.",
+      "ref": "theorem icici_paradoksu {α : Type*} [Nonempty α] (P : α → Prop) :\n    ∃ x, P x → ∀ y, P y := by sorry",
+      "pred": "theorem var_her {α : Type*} (P : α → Prop) (h : ∃ x, P x) : ∀ y, P y := by sorry"
+    },
+    {
+      "id": "kor_092",
+      "mod": "ispat",
+      "kategori": "kume_fonksiyon",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8667,
+      "lean_hatalar": [
+        "L90: Tactic `tauto` failed"
+      ],
+      "girdi": "Üç küme A, B ve C için A fark B birleşim C nin, A fark B ile A fark C nin kesişimine eşit olduğunu kanıtla.",
+      "ref": "theorem kume_fark_birlesim {α : Type*} (A B C : Set α) :\n    A \\ (B ∪ C) = (A \\ B) ∩ (A \\ C) := by\n  ext x\n  simp\n  tauto",
+      "pred": "theorem kume_fark_fark_birlesim {α : Type*} (A B C : Set α) : A \\ B ∪ C = (A \\ B) ∩ (A \\ C) := by\n  ext x\n  simp only [Set.mem_diff, Set.mem_union, Set.mem_inter_iff]\n  tauto"
+    },
+    {
+      "id": "kor_094",
+      "mod": "ispat",
+      "kategori": "kume_fonksiyon",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7478,
+      "lean_hatalar": [
+        "L103: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+        "L106: Function expected at"
+      ],
+      "girdi": "A nin B nin alt kumesi olmasi ancak ve ancak A kesisim B nin A ya esit olmasidir bunu lean4 de kanitla",
+      "ref": "theorem alt_kume_kesisim_denkligi {α : Type*} (A B : Set α) :\n    A ⊆ B ↔ A ∩ B = A := by\n  constructor\n  · intro h\n    ext x\n    simp only [Set.mem_inter_iff]\n    exact ⟨fun hx =>",
+      "pred": "theorem alt_kume_esdeger {α : Type*} (A B : Set α) : A ⊆ B ↔ A ∩ B = A := by\n  constructor\n  · intro h x hx\n    exact h hx\n  · intro h x hx\n    exact h hx"
+    }
+  ]
+}

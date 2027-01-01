@@ -1,0 +1,652 @@
+{
+  "kume": "eval\\kor_test.jsonl",
+  "tahmin": "reports\\tahmin-taban-kor.jsonl",
+  "lean_aktif": true,
+  "genel": {
+    "n": 200,
+    "lean_gecerlilik_pct": 0.0,
+    "token_f1_pct": 52.45,
+    "exact_match_pct": 0.0,
+    "saf_disiplin_pct": 0.0,
+    "dongu_pct": 0.5,
+    "beq_esdeger_pct": 0.0,
+    "beq_n": 200
+  },
+  "mod": {
+    "ifade": {
+      "n": 110,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 61.08,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 110
+    },
+    "ispat": {
+      "n": 90,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 41.92,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 1.11,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 90
+    }
+  },
+  "ciplak": {
+    "ciplak": {
+      "n": 45,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 9.68,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 45
+    },
+    "yonergeli": {
+      "n": 155,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 64.87,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.65,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 155
+    }
+  },
+  "kategori": {
+    "analiz": {
+      "n": 20,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 55.46,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 20
+    },
+    "cebir": {
+      "n": 26,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 57.8,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 26
+    },
+    "dizi_toplam": {
+      "n": 16,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 58.2,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 16
+    },
+    "esitsizlik": {
+      "n": 24,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 50.6,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 24
+    },
+    "kombinatorik_liste": {
+      "n": 12,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 52.21,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 12
+    },
+    "kume_fonksiyon": {
+      "n": 18,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 45.3,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 18
+    },
+    "lineer_karmasik": {
+      "n": 16,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 50.71,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 16
+    },
+    "mantik": {
+      "n": 16,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 45.25,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 16
+    },
+    "onarim": {
+      "n": 16,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 59.63,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 16
+    },
+    "sayi_teorisi": {
+      "n": 24,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 50.86,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 0.0,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 24
+    },
+    "soyut_cebir": {
+      "n": 12,
+      "lean_gecerlilik_pct": 0.0,
+      "token_f1_pct": 48.44,
+      "exact_match_pct": 0.0,
+      "saf_disiplin_pct": 0.0,
+      "dongu_pct": 8.33,
+      "beq_esdeger_pct": 0.0,
+      "beq_n": 12
+    }
+  },
+  "ornek_hatalar": [
+    {
+      "id": "kor_001",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.1186,
+      "lean_hatalar": [
+        "markdown_fence",
+        "import_yasak"
+      ],
+      "girdi": "Her a ve b gerçel sayısı için a artı b nin küpü ile a eksi b nin küpünün farkının, iki b çarpı üç a kare artı b kareye eşit olduğunu Lean 4 ",
+      "ref": "theorem kup_farki_ozdesligi (a b : ℝ) :\n    (a + b) ^ 3 - (a - b) ^ 3 = 2 * b * (3 * a ^ 2 + b ^ 2) := by\n  ring",
+      "pred": "İstenen eşitlik şu şekildedir:\n$$ (a+b)^3 - (a-b)^3 = 2b(3a^2 + b^2) $$\n\nBu eşitliği Lean 4'te ispatlamak için `mathlib` kütüphanesini kullanabiliriz. `mathlib`'te `ring` (halka) y"
+    },
+    {
+      "id": "kor_002",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8842,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "x ve y reel sayilar icin (x+2y)^2 + (2x-y)^2 = 5(x^2+y^2) esitligini kanitla",
+      "ref": "theorem iki_kare_toplami_bes_kati (x y : ℝ) :\n    (x + 2 * y) ^ 2 + (2 * x - y) ^ 2 = 5 * (x ^ 2 + y ^ 2) := by\n  ring",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem eq_sq_sum (x y : ℝ) : (x + 2 * y) ^ 2 + (2 * x - y) ^ 2 = 5 * (x ^ 2 + y ^ 2) := by\n  ring\n```"
+    },
+    {
+      "id": "kor_003",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7368,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "Tüm $a, b, c, d \\in \\mathbb{Z}$ tam sayıları için $(a^2 + b^2)(c^2 + d^2) = (ac - bd)^2 + (ad + bc)^2$ Brahmagupta-Fibonacci özdeşliğini isp",
+      "ref": "theorem brahmagupta_fibonacci_tam (a b c d : ℤ) :\n    (a ^ 2 + b ^ 2) * (c ^ 2 + d ^ 2) = (a * c - b * d) ^ 2 + (a * d + b * c) ^ 2 := by\n  ring",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem brahmagupta_fibonacci_identity (a b c d : ℤ) : \n  (a^2 + b^2) * (c^2 + d^2) = (a*c - b*d)^2 + (a*d + b*c)^2 := by\n  ring\n  <;> simp [mul_add, add_m"
+    },
+    {
+      "id": "kor_004",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.6264,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "Üç gerçel sayının toplamı sıfır ise küplerinin toplamının bu üç sayının çarpımının üç katına eşit olduğunu kanıtla.",
+      "ref": "theorem toplami_sifir_kupler (a b c : ℝ) (h : a + b + c = 0) :\n    a ^ 3 + b ^ 3 + c ^ 3 = 3 * a * b * c := by\n  have hc : c = -(a + b) := by linarith\n  rw [hc]\n  ring",
+      "pred": "```lean4\nimport Mathlib.Data.Real.Basic\nimport Mathlib.Algebra.Ring.Basic\n\ntheorem sum_of_cubes_identity (a b c : ℝ) (h : a + b + c = 0) : \n  a^3 + b^3 + c^3 = 3 * a * b * c := by\n"
+    },
+    {
+      "id": "kor_005",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.1198,
+      "lean_hatalar": [
+        "markdown_fence",
+        "import_yasak"
+      ],
+      "girdi": "x ikiden farkli bi reel sayiysa (x^2 - 4)/(x - 2) nin x+2 ye esit oldugunu lean4 de ispatlarmisin",
+      "ref": "theorem rasyonel_iki_kare_sadelestirme (x : ℝ) (hx : x ≠ 2) :\n    (x ^ 2 - 4) / (x - 2) = x + 2 := by\n  have hne : x - 2 ≠ 0 := sub_ne_zero.mpr hx\n  field_simp <;> ring",
+      "pred": "Harika bir soru! Lean4'te bu tür cebirsel eşitlikleri ispatlamak için `simp` (basitleme) komutu ve `norm_num` (sayısal basitleme) oldukça etkilidir.\n\nİstenen eşitlik:\n$$ \\frac{x^2 "
+    },
+    {
+      "id": "kor_006",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.6716,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "$a \\neq 0$ ve $b \\neq 0$ gerçel sayıları için $\\frac{1}{a} + \\frac{1}{b} = \\frac{a+b}{ab}$ eşitliğinin Lean 4 kanıtını ver.",
+      "ref": "theorem carpmaya_gore_ters_toplam (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) :\n    1 / a + 1 / b = (a + b) / (a * b) := by\n  field_simp <;> ring",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem inverse_sum_identity (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) : \n  1 / a + 1 / b = (a + b) / (a * b) := by\n  have h1 : 1 / a + 1 / b = (b + a) / (a * b)"
+    },
+    {
+      "id": "kor_007",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8679,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "x!=0 reel sayi ve x + 1/x = 3 ise x^2 + 1/x^2 = 7 oldugunu ispatla",
+      "ref": "theorem ters_toplamdan_kare_toplam (x : ℝ) (hx : x ≠ 0) (h : x + 1 / x = 3) :\n    x ^ 2 + 1 / x ^ 2 = 7 := by\n  have hsq : x ^ 2 + 1 / x ^ 2 = (x + 1 / x) ^ 2 - 2 := by\n    field_s",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem x_plus_inv_eq_3_implies_x_sq_plus_inv_sq_eq_7 (x : ℝ) (hx : x ≠ 0) (h : x + 1/x = 3) : x^2 + 1/x^2 = 7 := by\n  have h1 : x^2 + 1/x^2 = (x + 1/x)^2 "
+    },
+    {
+      "id": "kor_008",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.1594,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "İki gerçel sayı x ve y için üç x artı iki y on üçe ve beş x eksi dört y yediye eşitse x in üç, y nin iki olduğunu ispatla.",
+      "ref": "theorem lineer_sistem_cozum (x y : ℝ) (h1 : 3 * x + 2 * y = 13) (h2 : 5 * x - 4 * y = 7) :\n    x = 3 ∧ y = 2 := by\n  constructor <;> linarith",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem solve_linear_system : ∀ (x y : ℝ), (3 * x + 2 * y = 13 ∧ 5 * x - 4 * y = 21) → x = 3 ∧ y = 2 := by\n  intro h\n  have h1 : 3 * x + 2 * y = 13 := h.1\n"
+    },
+    {
+      "id": "kor_009",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.1886,
+      "lean_hatalar": [
+        "bildirim_yok"
+      ],
+      "girdi": "Bir $x \\in \\mathbb{R}$ sayısı $x^2 - 7x + 12 = 0$ denklemini sağlıyorsa $x = 3$ veya $x = 4$ olduğunu kanıtla.",
+      "ref": "theorem ikinci_derece_kokler_uc_dort (x : ℝ) (h : x ^ 2 - 7 * x + 12 = 0) :\n    x = 3 ∨ x = 4 := by\n  have hfac : (x - 3) * (x - 4) = 0 := by\n    calc (x - 3) * (x - 4) = x ^ 2 - 7",
+      "pred": "Verilen denklemin köklerinin $x = 3$ ve $x = 4$ olduğunu kanıtlamak için, bu sayıların denklemin sağladığı eşitliği sağlayan gerçek çözümler olduğunu göstermemiz yeterlidir. Bunun "
+    },
+    {
+      "id": "kor_010",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.4099,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "uc reel sayinin kareleri toplami sifirsa ucununde sifir oldugunu lean 4 kanitiyla yaz",
+      "ref": "theorem uc_kare_toplami_sifir (a b c : ℝ) (h : a ^ 2 + b ^ 2 + c ^ 2 = 0) :\n    a = 0 ∧ b = 0 ∧ c = 0 := by\n  have ha : a ^ 2 = 0 := by nlinarith [sq_nonneg a, sq_nonneg b, sq_nonn",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem sum_of_squares_zero_implies_zero (a b c : ℝ) (h : a^2 + b^2 + c^2 = 0) : a = 0 ∧ b = 0 ∧ c = 0 := by\n  have h1 : a = 0 := by\n    have h2 : 0 ≤ a^2 "
+    },
+    {
+      "id": "kor_011",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.5317,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "Her x gerçel sayısı için x kare artı p x artı q polinomu x eksi r ile x eksi s çarpımına eşitse, p nin r artı s toplamının eksilisine ve q n",
+      "ref": "theorem vieta_ikinci_derece (p q r s : ℝ)\n    (h : ∀ x : ℝ, x ^ 2 + p * x + q = (x - r) * (x - s)) :\n    p = -(r + s) ∧ q = r * s := by\n  have h0 : q = r * s := by\n    have := h 0\n",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem polynomial_identity_implication (p q r s : ℝ) :\n  (∀ x : ℝ, x^2 + p * x + q = (x - r) * (x - s)) →\n  p + s = r ∧ p * s = q := by\n  intro h\n  have h"
+    },
+    {
+      "id": "kor_012",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7488,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "a ve b reel sayilari icin a - b = 4 ve a * b = 5 veriliyorsa a^2 + b^2 = 26 oldugunu ispatla",
+      "ref": "theorem fark_ve_carpimdan_kare_toplami (a b : ℝ) (h1 : a - b = 4) (h2 : a * b = 5) :\n    a ^ 2 + b ^ 2 = 26 := by\n  calc a ^ 2 + b ^ 2 = (a - b) ^ 2 + 2 * (a * b) := by ring\n    _ ",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem a_b_sum_of_squares (a b : ℝ) (h1 : a - b = 4) (h2 : a * b = 5) : a^2 + b^2 = 26 := by\n  have h3 : (a + b)^2 = (a - b)^2 + 4 * (a * b) := by\n    rin"
+    },
+    {
+      "id": "kor_013",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.5344,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "her t tam sayisi icin (t+1)*(t^3 - t^2 + t - 1) carpiminin t^4 - 1 verdigini kanitla",
+      "ref": "theorem dorduncu_kuvvet_farki_carpan (t : ℤ) :\n    (t + 1) * (t ^ 3 - t ^ 2 + t - 1) = t ^ 4 - 1 := by\n  ring",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem product_identity (t : ℤ) : (t + 1) * (t^3 - t^2 + t - 1) = t^4 - 1 := by\n  have h1 : t^3 - t^2 + t - 1 = (t - 1) * (t^2 + 1) := by\n    ring\n  rw [h"
+    },
+    {
+      "id": "kor_014",
+      "mod": "ispat",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8374,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "$a \\neq 0$ ve $a + \\frac{1}{a} = t$ koşullarını sağlayan gerçel sayılar için $a^3 + \\frac{1}{a^3} = t^3 - 3t$ eşitliğini Lean 4'te ispatla.",
+      "ref": "theorem ters_toplamdan_kup_toplam (a t : ℝ) (ha : a ≠ 0) (ht : a + 1 / a = t) :\n    a ^ 3 + 1 / a ^ 3 = t ^ 3 - 3 * t := by\n  have h1 : a ^ 3 + 1 / a ^ 3 = (a + 1 / a) ^ 3 - 3 * (a",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem cubic_identity (a : ℝ) (h : a ≠ 0) (t : ℝ) (h_t : a + 1/a = t) : \n  a^3 + 1/a^3 = t^3 - 3*t := by\n  have h1 : a^3 + 1/a^3 = (a + 1/a)^3 - 3*(a + 1/"
+    },
+    {
+      "id": "kor_015",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.1426,
+      "lean_hatalar": [
+        "bildirim_yok",
+        "ifade_modunda_sorry_eksik"
+      ],
+      "girdi": "a sıfırdan farklı olmak üzere a, b, c gerçel sayıları için b kare eksi dört a c sıfırdan büyük veya eşitse, a x kare artı b x artı c eşittir",
+      "ref": "theorem diskriminant_gercel_kok (a b c : ℝ) (ha : a ≠ 0) (hΔ : 0 ≤ b ^ 2 - 4 * a * c) :\n    ∃ x : ℝ, a * x ^ 2 + b * x + c = 0 := by sorry",
+      "pred": "Verilen ifadeyi matematiksel olarak ifade edelim ve adım adım analiz edelim.\n\n**1. Verilen Koşullar:**\n*   $a, b, c$ gerçel sayılardır.\n*   $a \\neq 0$ (sıfırdan farklı).\n*   $b^2 -"
+    },
+    {
+      "id": "kor_016",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7714,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "Gerçel katsayılı bir $p \\in \\mathbb{R}[X]$ polinomu ve $a \\in \\mathbb{R}$ için $p(a) = 0 \\iff (X - a) \\mid p$ kalan teoremini Lean 4 ifadesi",
+      "ref": "theorem polinom_kok_bolunme (p : Polynomial ℝ) (a : ℝ) :\n    Polynomial.eval a p = 0 ↔ (Polynomial.X - Polynomial.C a) ∣ p := by sorry",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem remainder_theorem (p : Polynomial ℝ) (a : ℝ) : p.eval a = 0 ↔ (X - Polynomial.C a) ∣ p := by sorry\n```"
+    },
+    {
+      "id": "kor_017",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.9256,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "tam sayilar a ve b icin sophie germain ozdesligi: a^4 + 4*b^4 = (a^2 + 2*b^2 + 2*a*b)*(a^2 + 2*b^2 - 2*a*b) lean4 teorem imzasi",
+      "ref": "theorem sophie_germain_ozdesligi (a b : ℤ) :\n    a ^ 4 + 4 * b ^ 4 = (a ^ 2 + 2 * b ^ 2 + 2 * a * b) * (a ^ 2 + 2 * b ^ 2 - 2 * a * b) := by sorry",
+      "pred": "```lean4\ntheorem sophie_germain_identity (a b : ℤ) : a^4 + 4*b^4 = (a^2 + 2*b^2 + 2*a*b) * (a^2 + 2*b^2 - 2*a*b) := by sorry\n```"
+    },
+    {
+      "id": "kor_018",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.88,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "negatif olmayan ve birbirinden farkli a b reel sayilari icin 1/(kok a + kok b) = (kok a - kok b)/(a - b) ifadesini lean 4 e cevir",
+      "ref": "theorem eslenik_payda_rasyonellestirme (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hab : a ≠ b) :\n    1 / (Real.sqrt a + Real.sqrt b) = (Real.sqrt a - Real.sqrt b) / (a - b) := by sorry",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem negatif_olmayan_farklı_reel_sayılar_ikili (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hab : a ≠ b) : \n  1 / (Real.sqrt a + Real.sqrt b) = (Real.sqrt a - R"
+    },
+    {
+      "id": "kor_019",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.6286,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "İki gerçel sayının toplamı s ve çarpımı p ise, küplerinin toplamının s küp eksi üç p s olduğunu belirten Lean 4 önermesini yaz.",
+      "ref": "theorem toplam_carpim_kup_toplami (a b s p : ℝ) (hs : a + b = s) (hp : a * b = p) :\n    a ^ 3 + b ^ 3 = s ^ 3 - 3 * p * s := by sorry",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem sum_of_cubes_identity (s p : ℝ) : \n  ∀ x y : ℝ, x + y = s ∧ x * y = p → x^3 + y^3 = s^3 - 3 * p * s := by sorry\n```"
+    },
+    {
+      "id": "kor_020",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.199,
+      "lean_hatalar": [
+        "bildirim_yok",
+        "ifade_modunda_sorry_eksik"
+      ],
+      "girdi": "Gerçel $x, y$ sayıları için $x + y = 7$ ve $xy = 10$ ise $(x = 2 \\land y = 5)$ veya $(x = 5 \\land y = 2)$ olur.",
+      "ref": "theorem simetrik_sistem_iki_bes (x y : ℝ) (h1 : x + y = 7) (h2 : x * y = 10) :\n    (x = 2 ∧ y = 5) ∨ (x = 5 ∧ y = 2) := by sorry",
+      "pred": "Verilen koşulları inceleyelim:\n1.  $x + y = 7$\n2.  $xy = 10$\n\nBu iki denklemi sağlayan $x$ ve $y$ sayılarını bulmak için birinci dereceden (karekök) denklemine dönüşebiliriz. $x$ v"
+    },
+    {
+      "id": "kor_021",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8911,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "pozitif a ve b reel sayilari icin ln(a^2 * b^3) = 2*ln(a) + 3*ln(b) formal lean 4 yazimi",
+      "ref": "theorem logaritma_kuvvet_carpim (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :\n    Real.log (a ^ 2 * b ^ 3) = 2 * Real.log a + 3 * Real.log b := by sorry",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem ln_eq_log_identity (a b : ℝ) (ha : 0 < a) (hb : 0 < b) : \n  Real.log (a^2 * b^3) = 2 * Real.log a + 3 * Real.log b := by sorry\n```"
+    },
+    {
+      "id": "kor_022",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.7273,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "$e^{2x} - 5e^x + 6 = 0$ denklemini sağlayan her $x \\in \\mathbb{R}$ için $x = \\ln 2$ veya $x = \\ln 3$ önermesini Lean 4 olarak kodla.",
+      "ref": "theorem ustel_denklem_kokleri (x : ℝ) (h : Real.exp (2 * x) - 5 * Real.exp x + 6 = 0) :\n    x = Real.log 2 ∨ x = Real.log 3 := by sorry",
+      "pred": "```lean4\nimport Mathlib\nimport Mathlib.Data.Real.Basic\nimport Mathlib.Analysis.SpecialFunctions.Exp.Log\n\ntheorem exp_equation_solution : ∀ x : ℝ, Real.exp (2 * x) - 5 * Real.exp x "
+    },
+    {
+      "id": "kor_023",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.6118,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "Sıfırdan farklı iki gerçel katsayılı polinomun çarpımının derecesi, polinomların derecelerinin toplamına eşittir. Bunu Lean 4 ifadesi olarak",
+      "ref": "theorem polinom_carpim_derecesi (p q : Polynomial ℝ) (hp : p ≠ 0) (hq : q ≠ 0) :\n    (p * q).natDegree = p.natDegree + q.natDegree := by sorry",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem degree_product_of_nonzero_polynomials (P Q : Polynomial ℝ) (hP : P ≠ 0) (hQ : Q ≠ 0) : \n  (P * Q).degree = P.degree + Q.degree := by sorry\n```"
+    },
+    {
+      "id": "kor_024",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.8491,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "x 1 ve -1 den farkliysa 1/(x-1) - 1/(x+1) = 2/(x^2-1) esitliginin lean4 teorem imzasini cikar",
+      "ref": "theorem basit_kesir_farki (x : ℝ) (h1 : x ≠ 1) (h2 : x ≠ -1) :\n    1 / (x - 1) - 1 / (x + 1) = 2 / (x ^ 2 - 1) := by sorry",
+      "pred": "```lean4\ntheorem fraction_identity (x : ℝ) (hx : x ≠ 1 ∧ x ≠ -1) : \n  1 / (x - 1) - 1 / (x + 1) = 2 / (x ^ 2 - 1) := by sorry\n```"
+    },
+    {
+      "id": "kor_025",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.0512,
+      "lean_hatalar": [
+        "bildirim_yok",
+        "ifade_modunda_sorry_eksik"
+      ],
+      "girdi": "x reel sayisi icin |2x - 5| = 9 ancak ve ancak x = 7 veya x = -2",
+      "ref": "theorem mutlak_deger_denklemi (x : ℝ) :\n    |2 * x - 5| = 9 ↔ x = 7 ∨ x = -2 := by sorry",
+      "pred": "Verdiğiniz ifadeyi kontrol ettiğimizde, **bu ifade matematiksel olarak yanlıştır.**\n\n$|2x - 5| = 9$ denkleminin çözüm kümesi **sadece** $x = 7$ ve $x = -2$ değildir. Bu denklemin a"
+    },
+    {
+      "id": "kor_026",
+      "mod": "ifade",
+      "kategori": "cebir",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.9143,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "$a \\neq 0$ olmak üzere $ax^2 + bx + c = a\\left(x + \\frac{b}{2a}\\right)^2 + \\frac{4ac - b^2}{4a}$ tam kareye tamamlama formülünü Lean 4 ifade",
+      "ref": "theorem tam_kareye_tamamlama (a b c x : ℝ) (ha : a ≠ 0) :\n    a * x ^ 2 + b * x + c = a * (x + b / (2 * a)) ^ 2 + (4 * a * c - b ^ 2) / (4 * a) := by sorry",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem complete_square_formula (a b c : ℝ) (ha : a ≠ 0) : \n  a * x^2 + b * x + c = a * (x + b / (2 * a))^2 + (4 * a * c - b^2) / (4 * a) := by sorry\n```"
+    },
+    {
+      "id": "kor_027",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": true,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.0878,
+      "lean_hatalar": [
+        "markdown_fence",
+        "import_yasak"
+      ],
+      "girdi": "Her a ve b gerçel sayısı için a kare artı dört b karenin dört a b den büyük veya eşit olduğunu Lean 4 ile ispatla.",
+      "ref": "theorem agirlikli_iki_kare_esitsizligi (a b : ℝ) :\n    4 * a * b ≤ a ^ 2 + 4 * b ^ 2 := by\n  nlinarith [sq_nonneg (a - 2 * b)]",
+      "pred": "İstenen eşitsizlik şu şekildedir:\n$$a^2 + 4b^2 \\ge 4ab$$\n\nBu eşitsizliği **Lean 4** dilinde ispatlamak için `mathlib` kütüphanesindeki temel alçak eşitsizlikler (özellikle `sq_nonn"
+    },
+    {
+      "id": "kor_028",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.5078,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "Tüm $a, b, c \\in \\mathbb{R}$ için $a^2 + b^2 + c^2 \\ge ab + bc + ca$ eşitsizliğini eksiksiz kanıtla.",
+      "ref": "theorem uc_degisken_kare_carpim (a b c : ℝ) :\n    a * b + b * c + c * a ≤ a ^ 2 + b ^ 2 + c ^ 2 := by\n  nlinarith [sq_nonneg (a - b), sq_nonneg (b - c), sq_nonneg (c - a)]",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem sum_squares_ge_sum_products (a b c : ℝ) : a^2 + b^2 + c^2 ≥ a*b + b*c + c*a := by\n  have h1 : 0 ≤ (a - b)^2 + (b - c)^2 + (c - a)^2 := by positivit"
+    },
+    {
+      "id": "kor_029",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.3214,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "a, b, c, d reel sayilar icin 2 boyutlu cauchy schwarz: (a*c + b*d)^2 <= (a^2 + b^2)*(c^2 + d^2) ispatla",
+      "ref": "theorem cauchy_schwarz_iki_boyut (a b c d : ℝ) :\n    (a * c + b * d) ^ 2 ≤ (a ^ 2 + b ^ 2) * (c ^ 2 + d ^ 2) := by\n  nlinarith [sq_nonneg (a * d - b * c)]",
+      "pred": "```lean4\nimport Mathlib.Data.Real.Basic\nimport Mathlib.Algebra.Order.Ring.Defs\n\ntheorem cauchy_schwarz_2d (a b c d : ℝ) : \n  (a * c + b * d) ^ 2 ≤ (a ^ 2 + b ^ 2) * (c ^ 2 + d ^ 2)"
+    },
+    {
+      "id": "kor_030",
+      "mod": "ispat",
+      "kategori": "esitsizlik",
+      "ciplak": false,
+      "gecerli": false,
+      "beq": false,
+      "f1": 0.5987,
+      "lean_hatalar": [
+        "markdown_fence",
+        "sohbet_oneki"
+      ],
+      "girdi": "pozitif bi x reel sayisi icin x + 4/x in en az 4 oldugunu lean4 de kanitla",
+      "ref": "theorem pozitif_ters_toplam_en_az_dort (x : ℝ) (hx : 0 < x) :\n    4 ≤ x + 4 / x := by\n  have hxne : x ≠ 0 := ne_of_gt hx\n  have h1 : x + 4 / x - 4 = (x - 2) ^ 2 / x := by\n    field",
+      "pred": "```lean4\nimport Mathlib\n\ntheorem x_plus_four_div_x_ge_four (x : ℝ) (hx : 0 < x) : x + 4 / x ≥ 4 := by\n  have h₁ : 0 < x * x := mul_pos hx hx\n  have h₂ : 0 < x * x := by positivity\n"
+    }
+  ]
+}
