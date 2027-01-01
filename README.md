@@ -29,6 +29,14 @@ Tüm çıktılar gerçek **Lean 4 `v4.37.1` + Mathlib4** çekirdeğiyle derlenmi
 - **Eğitim:** Colab Pro NVIDIA L4 (`bf16`), QLoRA `r=32 / alpha=64`, 2 epoch (`1.668` adım, 49 dk 12 sn, tepe VRAM `12.362 MiB`, `eval_loss 0,15731`)
 - **GGUF:** `Q4_K_M` (`2.685,4 MiB`, RTX 4060 `62,9 tok/sn`) + `Q8_0` (`4.397,0 MiB`, maksimum `ispat` doğruluğu için önerilir)
 
+## Bağlantılar
+
+- **Masaüstü Uygulaması:** [pandakingpunc/megazeka-lean-app](https://github.com/pandakingpunc/megazeka-lean-app) (sıfır dış bağımlılık, yerel `llama-server` + canlı Lean 4 çekirdek doğrulama + 1 tıkla onarım)
+- **Hugging Face LoRA:** [pandakingpunc/megazeka-lean-tr](https://huggingface.co/pandakingpunc/megazeka-lean-tr)
+- **Hugging Face GGUF (`Q4_K_M` & `Q8_0`):** [pandakingpunc/megazeka-lean-tr-GGUF](https://huggingface.co/pandakingpunc/megazeka-lean-tr-GGUF)
+- **Hugging Face Veri Kümesi (14.737 Lean 4 doğrulamalı kayıt):** [pandakingpunc/megazeka-lean-tr-pairs](https://huggingface.co/datasets/pandakingpunc/megazeka-lean-tr-pairs)
+- **Mega Zeka Ailesi:** [pandakingpunc.github.io/megazeka-site](https://pandakingpunc.github.io/megazeka-site/)
+
 ## Lisans
 
 - **Kodlar:** [MIT License](LICENSE)
